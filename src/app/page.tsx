@@ -233,14 +233,14 @@ export default function Home() {
           <div className="pricing-grid">
             {[
               {
-                name: 'Starter', price: '149', period: '/mo', popular: false,
+                name: 'Starter', price: '50', period: '/mo', popular: false,
                 desc: 'For small businesses that need a professional online presence fast.',
                 yes: ['Custom 5-page website', 'Mobile-first responsive design', 'SEO setup & Google indexing', 'Contact form with email alerts', 'Google Maps integration', '2 rounds of revisions', 'Delivered in 2 weeks', 'Email support'],
                 no: ['WhatsApp AI chatbot', 'Business dashboard', 'SaaS / AI agents'],
                 btn: 'out', cta: 'Get Started', note: '$25/mo after for hosting & support'
               },
               {
-                name: 'Growth', price: '399', period: '/mo', popular: true,
+                name: 'Growth', price: '80', period: '/mo', popular: true,
                 desc: 'For businesses that want to automate, capture leads, and track performance.',
                 yes: ['Everything in Starter', 'Advanced website (unlimited pages)', 'E-commerce / booking system', 'WhatsApp AI chatbot', 'Lead capture & CRM integration', 'Business analytics dashboard', '5 rounds of revisions', 'Delivered in 3 weeks', 'WhatsApp + Email support'],
                 no: ['Custom SaaS platform', 'Document Intelligence'],
@@ -301,7 +301,7 @@ export default function Home() {
               </p>
               {[
                 { icon: '💬', label: 'WhatsApp', val: '+92-334-7646598', href: 'https://wa.me/923347646598', bg: 'rgba(37,211,102,0.12)' },
-                { icon: '✉️', label: 'Email Us', val: 'swiftsys@gmail.com', href: 'mailto:swiftsys@gmail.com', bg: 'rgba(0,212,255,0.10)' },
+                { icon: '✉️', label: 'Email Us', val: 'swiftsys.ai@gmail.com', href: 'mailto:swiftsys.ai@gmail.com', bg: 'rgba(0,212,255,0.10)' },
                 { icon: '🕐', label: 'Response Time', val: 'Within 24 hours', href: null, bg: 'rgba(123,47,255,0.12)' },
               ].map(c => (
                 <a key={c.label} href={c.href || '#'} className="contact-method" style={{ cursor: c.href ? 'pointer' : 'default' }}>
